@@ -27,6 +27,8 @@ app.get("/", (req, res) => {
 
 app.use("/api/auth", authRouter);
 console.log("✅ authRouter registrado"); // ← agrega esto
+console.log("por finnnnnnnnnnnnnnnnn se guardo este perro mensaje carajo"); // ← agrega esto
+
 //Rutas
 app.use("/api/productos", productosRouter);
 

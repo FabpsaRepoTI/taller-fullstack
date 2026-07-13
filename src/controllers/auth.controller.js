@@ -66,5 +66,3 @@ export const login = async (req, res) => {
 };
 
 
-
-//cliente sin cotizacion tolv1a-224
